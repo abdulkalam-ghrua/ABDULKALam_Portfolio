@@ -7,7 +7,8 @@ export default function Home() {
     <main className="page">
       <nav className="nav" aria-label="Primary navigation">
         <a className="brand" href="#home" aria-label="Abdul Kalam, home">
-          AK<span>.</span>
+          <span className="brandMark">AK</span>
+          <span className="brandName">Abdul Kalam</span>
         </a>
         <div className="navLinks">
           <a href="#about">About</a>
@@ -23,16 +24,14 @@ export default function Home() {
       <section className="hero" id="home">
         <div className="heroCopy">
           <p className="eyebrow">
-            <span className="pulse" /> Academic portfolio
+            <span className="pulse" /> Assistant Professor
           </p>
           <h1>
             Abdul
             <br />
             <em>Kalam.</em>
           </h1>
-          <p className="role">
-            Assistant Professor <span>·</span> 15 years of experience
-          </p>
+          <p className="role">Higher Education · Research · Mentorship</p>
           <p className="intro">
             Committed to teaching, research, and guiding meaningful academic
             work. Explore my academic profile, research interests, and
@@ -48,9 +47,10 @@ export default function Home() {
           </div>
         </div>
         <div className="heroAside">
-          <div className="monogram">AK</div>
-          <div className="orbit orbitOne" />
-          <div className="orbit orbitTwo" />
+          <div className="portraitCard" aria-label="Academic profile">
+            <span className="portraitIndex">AK</span>
+            <div className="portraitGrid" />
+          </div>
           <div className="asideNote">
             <span>15</span>
             <small>

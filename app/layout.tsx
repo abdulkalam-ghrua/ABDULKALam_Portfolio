@@ -3,7 +3,8 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Abdul Kalam | Academic Portfolio",
-  description: "Academic portfolio of Abdul Kalam, Assistant Professor with 15 years of experience.",
+  description:
+    "Academic profile of Abdul Kalam, Assistant Professor, educator, researcher and academic mentor.",
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
